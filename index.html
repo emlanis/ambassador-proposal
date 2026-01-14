@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aleo Ambassador Portal Proposal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero" id="top">
+        <nav class="nav">
+          <div class="brand">
+            <img src="assets/aleo.jpg" alt="Aleo logo" />
+            <div>
+              <span class="brand-title">Aleo Ambassador Portal</span>
+              <span class="brand-subtitle">Supporters & Ambassadors Program Console</span>
+            </div>
+          </div>
+          <a class="cta" href="https://t.me/emlanis" target="_blank" rel="noreferrer">Contact emlanis / Request a demo</a>
+        </nav>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="pill">Built from a proven KPI system (Secret Soldiers)</p>
+            <h1>Replace spreadsheets with a real‑time, fraud‑resistant ambassador platform.</h1>
+            <p>
+              Aleo can run a fully branded, zero‑to‑low‑cost portal for ambassadors to submit proof of work,
+              see live performance, and earn transparent rewards — without relying on expensive quest platforms
+              like Zealy, Galxe, Domino, or Layer3.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="https://t.me/emlanis" target="_blank" rel="noreferrer">Contact emlanis / Request a demo</a>
+              <a class="ghost" href="#full-proposal">Read full proposal</a>
+            </div>
+            <div class="proof">
+              <span>Reference architecture:</span>
+              <a href="https://github.com/emlanis/soldiers" target="_blank" rel="noreferrer">Secret Soldiers KPI Platform</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>What Aleo gets</h2>
+            <ul>
+              <li>Real‑time accountability & rankings</li>
+              <li>Moderation with audit trails</li>
+              <li>Configurable KPI scoring</li>
+              <li>Near‑free infrastructure</li>
+              <li>Scales from 10 → 1000+ ambassadors</li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main class="dark-zone">
+        <section id="overview" class="section">
+          <div class="section-title">
+            <span>Overview</span>
+            <p>
+              A streamlined portal for Aleo Supporters & Ambassadors: submit proof‑of‑work links, see live
+              performance, and reward top contributors with clear, transparent KPIs.
+            </p>
+          </div>
+          <div class="grid">
+            <div class="card">
+              <h3>Purpose</h3>
+              <p>Replace manual tracking with measurable contributions, consistent scoring, and automated rollups.</p>
+            </div>
+            <div class="card">
+              <h3>Target users</h3>
+              <p>Ambassadors, moderators, and admins — each with role‑based access and clear workflows.</p>
+            </div>
+            <div class="card">
+              <h3>Cost focus</h3>
+              <p>Supabase free tier + Streamlit Community Cloud or Vercel. Optional integrations are opt‑in.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="benefits" class="section alt">
+          <div class="section-title">
+            <span>Benefits</span>
+            <p>Clear results, less manual work, and a system that scales with Aleo’s community.</p>
+          </div>
+          <div class="grid">
+            <div class="card">
+              <h3>Accountability</h3>
+              <p>Ambassadors see live performance and understand exactly how they are scored.</p>
+            </div>
+            <div class="card">
+              <h3>Anti‑fraud</h3>
+              <p>Duplicate detection, moderation, and audit logs prevent manipulation.</p>
+            </div>
+            <div class="card">
+              <h3>Retention</h3>
+              <p>Gamified rankings and visible progress keep high performers engaged.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="features" class="section">
+          <div class="section-title">
+            <span>Features</span>
+            <p>Based on the Secret Soldiers platform, adapted for Aleo’s mission.</p>
+          </div>
+          <div class="grid">
+            <div class="card">
+              <h3>Ambassador login</h3>
+              <p>Supabase Auth with role‑based access control.</p>
+            </div>
+            <div class="card">
+              <h3>Proof submissions</h3>
+              <p>Category‑based submissions with validation and optional metadata capture.</p>
+            </div>
+            <div class="card">
+              <h3>Leaderboards</h3>
+              <p>Weekly, monthly, and optional category leaderboards with tie‑breakers.</p>
+            </div>
+            <div class="card">
+              <h3>Moderator console</h3>
+              <p>Edit, approve/reject, delete, and audit actions.</p>
+            </div>
+            <div class="card">
+              <h3>Exports</h3>
+              <p>One‑click CSV exports per month and per ambassador.</p>
+            </div>
+            <div class="card">
+              <h3>Configurable KPI</h3>
+              <p>Weights, categories, and scoring ranges are stored in the DB, not hard‑coded.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="architecture" class="section alt">
+          <div class="section-title">
+            <span>Architecture</span>
+            <p>Minimal, proven stack with strong security and low operational cost.</p>
+          </div>
+          <div class="grid">
+            <div class="card">
+              <h3>Supabase</h3>
+              <p>Auth, Postgres, RLS, optional storage. Free tier covers MVP.</p>
+            </div>
+            <div class="card">
+              <h3>Frontend</h3>
+              <p>Streamlit dashboards for MVP; Vercel/Next.js for future upgrade.</p>
+            </div>
+            <div class="card">
+              <h3>Anti‑fraud</h3>
+              <p>Duplicate detection + moderation queue + audit logs.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="roadmap" class="section">
+          <div class="section-title">
+            <span>Roadmap</span>
+            <p>Fast delivery using an existing working blueprint.</p>
+          </div>
+          <div class="timeline">
+            <div class="milestone">
+              <h3>MVP (1–2 days)</h3>
+              <p>Auth + submissions + weekly/monthly leaderboard + basic admin console.</p>
+            </div>
+            <div class="milestone">
+              <h3>V1 (2–4 days)</h3>
+              <p>Moderation workflows, audit logs, configurable categories + weights.</p>
+            </div>
+            <div class="milestone">
+              <h3>V2 (4–8 days)</h3>
+              <p>Advanced analytics, badges, streaks, export automation, and scaling upgrades.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="cost" class="section alt">
+          <div class="section-title">
+            <span>Cost</span>
+            <p>Designed to run free or near‑free.</p>
+          </div>
+          <div class="grid">
+            <div class="card">
+              <h3>Supabase</h3>
+              <p>Free tier handles MVP + early growth.</p>
+            </div>
+            <div class="card">
+              <h3>Hosting</h3>
+              <p>Streamlit Community Cloud or Vercel (free tiers).</p>
+            </div>
+            <div class="card">
+              <h3>No paid APIs</h3>
+              <p>Optional integrations can be added later.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="cta" class="section">
+          <div class="section-title">
+            <span>CTA</span>
+            <p>Ready to launch Aleo’s own internal KPI portal?</p>
+          </div>
+          <div class="cta-card">
+            <div>
+              <h3>Contact emlanis / Request a demo</h3>
+              <p>Email: <a href="mailto:emlanisk@gmail.com">emlanisk@gmail.com</a></p>
+              <p>Telegram: <a href="https://t.me/emlanis" target="_blank" rel="noreferrer">t.me/emlanis</a></p>
+              <p>Discord: emlanis</p>
+              <p>X DM: <a href="https://x.com/emlanis_" target="_blank" rel="noreferrer">@emlanis_</a></p>
+            </div>
+            <a class="button" href="https://t.me/emlanis" target="_blank" rel="noreferrer">Contact emlanis / Request a demo</a>
+          </div>
+
+          <div id="full-proposal" class="proposal">
+            <h3>Full Proposal (technical)</h3>
+            <p>
+              The Aleo Supporters & Ambassador Portal mirrors the Secret Soldiers KPI platform architecture and
+              expands it into a configurable system: ambassadors submit proof‑of‑work links; moderators validate
+              and score them; admins view transparent leaderboards with weekly/monthly rollups.
+            </p>
+            <div class="proposal-grid">
+              <div>
+                <h4>User roles</h4>
+                <ul>
+                  <li>Ambassador: submit, view own stats, leaderboard view.</li>
+                  <li>Moderator: review, edit/delete, approve/reject, audit actions.</li>
+                  <li>Admin: full control + system settings.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>KPI categories</h4>
+                <ul>
+                  <li>Content creation (threads/videos/blogs).</li>
+                  <li>Social engagement (replies/quotes/RTs on Aleo).</li>
+                  <li>Onboarding (helping new users).</li>
+                  <li>Ecosystem help (guides, FAQs, support).</li>
+                  <li>IRL/events (manual approval).</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Supabase tables</h4>
+                <ul>
+                  <li>ambassadors</li>
+                  <li>submissions</li>
+                  <li>categories</li>
+                  <li>leaderboard_rollups</li>
+                  <li>audit_logs</li>
+                  <li>settings</li>
+                </ul>
+              </div>
+              <div>
+                <h4>RLS policies</h4>
+                <ul>
+                  <li>Ambassadors see own submissions.</li>
+                  <li>Moderators see assigned or all.</li>
+                  <li>Admins full read/write.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="proposal-grid">
+              <div>
+                <h4>Leaderboards</h4>
+                <ul>
+                  <li>Weekly + monthly.</li>
+                  <li>Tie‑breakers: score desc, total desc, name asc.</li>
+                  <li>Optional category leaderboards.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Anti‑fraud</h4>
+                <ul>
+                  <li>Duplicate detection.</li>
+                  <li>Category validation.</li>
+                  <li>Audit logs for edits/deletes.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Exports</h4>
+                <ul>
+                  <li>CSV per month and per ambassador.</li>
+                  <li>Snapshot history for rewards.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Hosting</h4>
+                <ul>
+                  <li>Supabase free tier + Streamlit Community Cloud.</li>
+                  <li>Vercel option for a React/Next.js UI.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="proposal-grid">
+              <div>
+                <h4>Milestones</h4>
+                <ul>
+                  <li>MVP: 1–2 days.</li>
+                  <li>V1: 2–4 days.</li>
+                  <li>V2: 4–8 days.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Why Aleo wins</h4>
+                <ul>
+                  <li>Proven blueprint, low cost, fast launch.</li>
+                  <li>Transparent contribution tracking.</li>
+                  <li>Scales beyond 2026 without platform lock‑in.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Proposal by emlanis</span>
+        <span>© 2025 Aleo Ambassador Portal (concept)</span>
+      </footer>
+    </div>
+  </body>
+</html>
